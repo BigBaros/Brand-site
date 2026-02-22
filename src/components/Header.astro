@@ -1,0 +1,38 @@
+<header class="border-b border-gray-200">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    
+    <a href="/" class="text-xl font-bold">BrandulTau</a>
+
+    <!-- Desktop -->
+    <nav class="hidden md:flex gap-8 text-sm font-medium">
+      <a href="/" class="hover:text-blue-600">Home</a>
+      <a href="/products" class="hover:text-blue-600">Products</a>
+      <a href="/services" class="hover:text-blue-600">Services</a>
+      <a href="/about" class="hover:text-blue-600">About</a>
+      <a href="/contact" class="hover:text-blue-600">Contact</a>
+    </nav>
+
+    <!-- Mobile hamburger -->
+    <button id="menu-btn" class="md:hidden text-2xl focus:outline-none">☰</button>
+  </div>
+
+  <!-- Mobile menu -->
+  <nav id="mobile-menu" class="fixed top-0 left-0 w-64 h-full bg-white shadow-lg transform -translate-x-full transition-transform duration-300 md:hidden z-50">
+    <div class="flex flex-col p-6 gap-6 mt-16">
+      <a href="/" class="hover:text-blue-600">Home</a>
+      <a href="/products" class="hover:text-blue-600">Products</a>
+      <a href="/services" class="hover:text-blue-600">Services</a>
+    
+      <a href="/about" class="hover:text-blue-600">About</a>
+      <a href="/contact" class="hover:text-blue-600">Contact</a>
+    </div>
+  </nav>
+
+  <script type="module">
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('-translate-x-full');
+    });
+  </script>
+</header>
